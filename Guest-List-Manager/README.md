@@ -10,7 +10,7 @@ A guest-list exercise that accepts and displays names using JavaScript.
 
 ## Run locally
 
-Open `Project-80Template-main/index.html` in a web browser. Some external resources or older dependencies may no longer load.
+Open `Code/index.html` in a web browser. Some external resources or older dependencies may no longer load.
 
 ## Project context
 

@@ -10,7 +10,7 @@ A basic drawing application using the HTML canvas and mouse events.
 
 ## Run locally
 
-Open `C82CanvasPaint/index.html` in a web browser. Some external resources or older dependencies may no longer load.
+Open `canvas paint/index.html` in a web browser. Some external resources or older dependencies may no longer load.
 
 ## Project context
 
