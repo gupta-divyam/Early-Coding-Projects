@@ -4,7 +4,7 @@ A collection of 17 early web development exercises from my initial coding journe
 
 ## About this archive
 
-The project code and assets are preserved as historical learning work, except that contact details have been replaced with fictional placeholders for privacy. Some projects rely on older libraries or external resources and may not work in modern browsers without adjustments.
+The project code and assets are preserved as historical learning work, except that contact details, personal biographical information, and family names and photo links have been replaced with generic placeholders for privacy. Some projects rely on older libraries or external resources and may not work in modern browsers without adjustments.
 
 ## Usage
 
