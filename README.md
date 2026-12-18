@@ -1,15 +1,19 @@
 # Early Coding Projects
 
-A collection of 17 early web development exercises from my initial coding journey, around 2020–2022. These projects document my progress while learning HTML, CSS, and JavaScript, including course-guided exercises and templates.
+This repository contains 17 of my earliest web development projects from my initial programming journey, around 2020–2022. During this period, I explored HTML, CSS and JavaScript through small websites, interactive applications, games and course-guided exercises.
 
-## About this archive
+## Background
 
-The project code and assets are preserved as historical learning work, except that contact details, personal biographical information, and family names and photo links have been replaced with generic placeholders for privacy. Some projects rely on older libraries or external resources and may not work in modern browsers without adjustments.
+I developed many more projects during those early years, but unfortunately, my old computer became corrupted and I lost access to a large portion of my work. The projects preserved here represent part of the collection I was able to recover.
 
-## Usage
+I have kept this repository as a record of my learning journey and how my programming skills have developed over time.
 
-Explore each project folder and open its `index.html` in a browser, or serve the folder locally. Some projects have nested entry points.
+## Running the projects
 
-## Attribution
+Explore the individual project folders and open the corresponding `index.html` file in a web browser. Some projects have nested entry points or depend on older libraries and external resources that may no longer work as intended.
 
-Some projects were developed using educational templates, third-party libraries, and media. Original attribution and license notices are retained where available. This archive does not claim ownership of third-party materials.
+## Preservation and attribution
+
+The original code and assets are preserved wherever possible. Personal contact details, biographical information and family photo links have been replaced with generic placeholders for privacy.
+
+Some projects were created using educational templates, third-party libraries and media. Original attribution and license notices are retained where available; this archive does not claim ownership of third-party materials.
